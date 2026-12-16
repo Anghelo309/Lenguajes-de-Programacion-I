@@ -1,0 +1,19 @@
+{
+    "partidas": 3,
+    "mejores": {
+        "4": {
+            "puntaje": 3404,
+            "movimientos": 17,
+            "tiempo": 25
+        },
+        "5": {
+            "puntaje": 1092,
+            "movimientos": 83,
+            "tiempo": 155
+        }
+    },
+    "config": {
+        "discos": 5,
+        "velocidad": 5
+    }
+}
